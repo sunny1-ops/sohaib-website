@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sohaib - Professional Footballer</title>
+  <style>
+    /* Reset & base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      height: 100%;
+      width: 100%;
+      overflow-x: hidden; /* Prevent horizontal scroll */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #111;
+      color: #fff;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* Navigation Bar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: center;
+      z-index: 9999;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+    nav ul li {
+      font-weight: bold;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #e60000;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      width: 100%;
+      background-image: url('https://static.vecteezy.com/system/resources/thumbnails/038/534/942/small_2x/ai-generated-nighttime-football-creative-concept-of-an-empty-stadium-photo.jpg');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      position: relative;
+      overflow: hidden;
+      z-index: 0;
+    }
+    /* Dark overlay on hero */
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1;
+    }
+    .hero > div {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+    .hero p {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+    .btn {
+      background: #e60000;
+      color: white;
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(230, 0, 0, 0.5);
+      transition: background 0.3s ease;
+      display: inline-block;
+    }
+    .btn:hover {
+      background: #cc0000;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #e60000;
+    }
+    p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      text-align: center;
+    }
+
+    /* Stats Section */
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 30px;
+      max-width: 700px;
+      margin: auto;
+    }
+    .stat-box {
+      background: #222;
+      padding: 30px 20px;
+      border-radius: 15px;
+      flex: 1 1 150px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(230, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+    .stat-box:hover {
+      transform: translateY(-10px);
+    }
+    .stat-number {
+      font-size: 3rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #e60000;
+    }
+    .stat-label {
+      font-size: 1.1rem;
+      color: #ccc;
+    }
+
+    /* Contact Section */
+    .contact-info {
+      text-align: center;
+      font-size: 1.3rem;
+    }
+    .contact-info a {
+      color: #e60000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 3rem;
+      }
+      .hero p {
+        font-size: 1.1rem;
+      }
+      nav ul {
+        gap: 15px;
+      }
+      .stats {
+        flex-direction: column;
+        max-width: 100%;
+      }
+      .stat-box {
+        flex: none;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#stats">Stats</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero / Home -->
+  <section id="home" class="hero">
+    <div>
+      <h1>Sohaib</h1>
+      <p>Professional Footballer | Passionate Athlete | Team Player</p>
+      <a href="#about" class="btn">Learn More</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I’m Sohaib, a professional footballer with a burning passion for the beautiful game. Over the years, I’ve honed my skills, worked tirelessly on and off the pitch, and contributed to my team’s success through dedication, discipline, and teamwork.
+    </p>
+    <p>
+      My journey is fueled by the love of football, constant learning, and the desire to inspire others. Join me as I continue to chase my dreams and reach new heights in my football career.
+    </p>
+  </section>
+
+  <!-- Stats -->
+  <section id="stats">
+    <h2>My Football Stats</h2>
+    <div class="stats">
+      <div class="stat-box">
+        <div class="stat-number">150+</div>
+        <div class="stat-label">Matches Played</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">85</div>
+        <div class="stat-label">Goals Scored</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">60</div>
+        <div class="stat-label">Assists</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">10</div>
+        <div class="stat-label">Awards Won</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p class="contact-info">
+      Interested in connecting? Feel free to reach out to me at:
+      <br /><br />
+      <a href="mailto:sohaibmx333@gmail.com">sohaibmx333@gmail.com</a>
+    </p>
+  </section>
+
+</body>
+</html>
